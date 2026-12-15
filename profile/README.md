@@ -1,44 +1,32 @@
-<br>
-
-<p style="text-align:center;" align="center">
-      <td align="center"><img src="https://avatars.githubusercontent.com/u/263874945?v=4" width="200px;" alt="FireForm Logo"/>
-      </td>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fireform-core/.github/main/resources/logo.png" width="160" alt="FireForm logo">
 </p>
-<h1 align="center"> Welcome to FireForm </h1>
 
-<h5 align="center">
+<h1 align="center">FireForm</h1>
 
-[FireForm](https://fireform-core.github.io/FireForm/) is a recognized Digital Public Good (DPG) from the United Nations and the 1st Place Winner of the Reboot the Earth hackathon. It is an open-source "report once, file everywhere" system that eliminates redundant paperwork for first responders like firefighters, saving hundreds of hours per shift.
+<p align="center"><b>Report once, file everywhere.</b></p>
 
-[![DPG Badge](https://img.shields.io/badge/Verified-DPG-3333AB?logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iMzEiIGhlaWdodD0iMzMiIHZpZXdCb3g9IjAgMCAzMSAzMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE0LjIwMDggMjEuMzY3OEwxMC4xNzM2IDE4LjAxMjRMMTEuNTIxOSAxNi40MDAzTDEzLjk5MjggMTguNDU5TDE5LjYyNjkgMTIuMjExMUwyMS4xOTA5IDEzLjYxNkwxNC4yMDA4IDIxLjM2NzhaTTI0LjYyNDEgOS4zNTEyN0wyNC44MDcxIDMuMDcyOTdMMTguODgxIDUuMTg2NjJMMTUuMzMxNCAtMi4zMzA4MmUtMDVMMTEuNzgyMSA1LjE4NjYyTDUuODU2MDEgMy4wNzI5N0w2LjAzOTA2IDkuMzUxMjdMMCAxMS4xMTc3TDMuODQ1MjEgMTYuMDg5NUwwIDIxLjA2MTJMNi4wMzkwNiAyMi44Mjc3TDUuODU2MDEgMjkuMTA2TDExLjc4MjEgMjYuOTkyM0wxNS4zMzE0IDMyLjE3OUwxOC44ODEgMjYuOTkyM0wyNC44MDcxIDI5LjEwNkwyNC42MjQxIDIyLjgyNzdMMzAuNjYzMSAyMS4wNjEyTDI2LjgxNzYgMTYuMDg5NUwzMC42NjMxIDExLjExNzdMMjQuNjI0MSA5LjM1MTI3WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==)](https://digitalpublicgoods.net/r/dpg-slug)
+FireForm is an open-source, local-first tool for first responders. Describe an incident once, typed or spoken, and FireForm fills your PDF forms from that one description. You review the result before you use it. It runs on your own computer with a local model through Ollama by default; cloud providers are optional.
 
-</h5>
-
-<br>
+FireForm started at Reboot the Earth, a hackathon hosted by the United Nations and UC Santa Cruz, where it won 1st place. It is a recognized Digital Public Good (Digital Public Goods Alliance) and is built by volunteers.
 
 <p align="center">
-   <a href="https://github.com/fireform-core" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white"></a>
-  	&nbsp;
-   <a href="https://fireform-core.github.io/FireForm/" target="_blank"><img src="https://img.shields.io/badge/Live Project-4CAF50.svg?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
-  	&nbsp;
-   <a href="mailto:contact@fireform.example.com" target="_blank"><img src="https://img.shields.io/badge/Email Us-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  	&nbsp;
-   <a href="https://discord.gg/GjTvNXTrzP"
-         target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2.svg?style=for-the-badge&logo=discord&logoColor=white"></a>
-  	&nbsp;
-   <a href="https://fireform-core.github.io/FireForm/" target="_blank"><img src="https://img.shields.io/badge/Documentation-FF914D?style=for-the-badge&logo=mdnwebdocs&logoColor=white"></a>
-  	&nbsp;
+  <a href="https://github.com/fireform-core"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white" alt="GitHub"></a>
+  <a href="https://fireform-core.github.io/fireform-website/"><img src="https://img.shields.io/badge/Website-4CAF50.svg?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a>
+  <a href="https://discord.gg/GjTvNXTrzP"><img src="https://img.shields.io/badge/Discord-5865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.digitalpublicgoods.net/r/fireform"><img src="https://img.shields.io/badge/Digital%20Public%20Good-3333AB.svg?style=for-the-badge" alt="Recognized Digital Public Good"></a>
 </p>
 
-<div align="center">
+## Repositories
 
-[<kbd><br><b> ⭐ Star and Try Out FireForm ➜ </b><br></kbd>](https://github.com/fireform-core/FireForm)
+- [fireform-frontend](https://github.com/fireform-core/fireform-frontend): the desktop app (Electron). Downloads are on its [Releases page](https://github.com/fireform-core/fireform-frontend/releases).
+- [fireform-backend](https://github.com/fireform-core/fireform-backend): the local API that extracts incident details and fills the PDFs.
+- [fireform-website](https://github.com/fireform-core/fireform-website): the project website.
 
-</div>
+## Try it
 
-<p align="center">
-  💬 Have questions or ideas? Join our <a href="https://discord.gg/vbk3cTdg">Discord community</a> — connect with the FireForm team, ask questions, and help shape the future of emergency documentation.
-</p>
+Download the desktop app from the [fireform-frontend Releases page](https://github.com/fireform-core/fireform-frontend/releases).
 
-<br>
+## Join us
 
+Developers, designers, first responders and anyone who fills out incident forms are welcome. We meet weekly on [Discord](https://discord.gg/GjTvNXTrzP); join for the current schedule.
